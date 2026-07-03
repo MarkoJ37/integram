@@ -1,0 +1,79 @@
+{
+  "id": "valentinovo",
+  "title": "Valentinovo",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "ime",
+      "label": "Ime",
+      "items": [
+        "Maja",
+        "Sara",
+        "Tina",
+        "Vana",
+        "Lana"
+      ]
+    },
+    {
+      "id": "prodavnica",
+      "label": "Prodavnica",
+      "items": [
+        "Konzum",
+        "Getro",
+        "Merkator",
+        "Lidl",
+        "Merkur"
+      ]
+    },
+    {
+      "id": "poklon",
+      "label": "Poklon",
+      "items": [
+        "čokolada",
+        "baloni",
+        "gumice za kosu",
+        "ogledalce",
+        "privezak za ključeve"
+      ]
+    }
+  ],
+  "clues": [
+    "Tin je kupio privezak za ključeve pre nego što je kupio Sari poklon, i pre nego što je otišao sa mamom u Merkur.",
+    "Maja nije dobila ni balone ni ogledalce.",
+    "U Merkuru Tin nije kupio ni gumice za kosu ni čokoladu.",
+    "Ni u Getru ni u Lidlu tog dana nije bilo balona i boja kakve je Tin želeo.",
+    "Ni Tina ni Lana nisu dobile gumice za kosu, a njihovi pokloni nisu stigli iz Merkura.",
+    "Majin poklon je kupljen pre Sarinog, ali nije kupljen u Konzumu.",
+    "Za Saru je Tin odabrao čokoladu, a Vana nije dobila balone.",
+    "U Konzumu nisu kupljeni ni čokolada ni baloni.",
+    "Lana se obradovala svom poklonu, ali to nije bio privezak za ključeve.",
+    "Sara nije dobila gumice za kosu, kao ni devojčica koja je dobila poklon kupljen u Lidlu."
+  ],
+  "solution": [
+    {
+      "ime": "Maja",
+      "prodavnica": "Getro",
+      "poklon": "gumice za kosu"
+    },
+    {
+      "ime": "Sara",
+      "prodavnica": "Lidl",
+      "poklon": "čokolada"
+    },
+    {
+      "ime": "Tina",
+      "prodavnica": "Konzum",
+      "poklon": "privezak za ključeve"
+    },
+    {
+      "ime": "Vana",
+      "prodavnica": "Merkur",
+      "poklon": "ogledalce"
+    },
+    {
+      "ime": "Lana",
+      "prodavnica": "Merkator",
+      "poklon": "baloni"
+    }
+  ]
+}

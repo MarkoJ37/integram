@@ -1,0 +1,30 @@
+{
+  "id": "trka-gradova",
+  "title": "Trka po gradovima",
+  "difficulty": "easy",
+  "categories": [
+    { "id": "trkac", "label": "Trkač", "items": ["Ana", "Boris", "Vera", "Goran"] },
+    { "id": "broj", "label": "Broj", "items": ["7", "12", "19", "23"] },
+    { "id": "grad", "label": "Grad", "items": ["Beograd", "Novi Sad", "Niš", "Subotica"] },
+    { "id": "vreme", "label": "Vreme", "items": ["32:10", "33:45", "35:20", "37:05"] }
+  ],
+  "clues": [
+    "Boris je pretrčao stazu za 32:10.",
+    "Trkač sa brojem 12 zove se Ana.",
+    "Trkačica iz Subotice pretrčala je stazu za 37:05.",
+    "Goran nije iz Beograda ni iz Subotice.",
+    "Trkač sa brojem 19 je iz Novog Sada.",
+    "Ana nije iz Beograda.",
+    "Broj 23 pripada trkaču iz Niša.",
+    "Vera ima broj 7.",
+    "Trkač iz Beograda pretrčao je stazu za 35:20.",
+    "Goran je pretrčao stazu za 33:45.",
+    "Boris je iz Niša."
+  ],
+  "solution": [
+    { "trkac": "Ana", "broj": "12", "grad": "Subotica", "vreme": "37:05" },
+    { "trkac": "Boris", "broj": "23", "grad": "Niš", "vreme": "32:10" },
+    { "trkac": "Vera", "broj": "7", "grad": "Beograd", "vreme": "35:20" },
+    { "trkac": "Goran", "broj": "19", "grad": "Novi Sad", "vreme": "33:45" }
+  ]
+}

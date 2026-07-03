@@ -1,0 +1,76 @@
+{
+  "id": "takmicenje-iz-matematike",
+  "title": "Takmičenje iz matematike",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "ime",
+      "label": "Ime",
+      "items": [
+        "Toni",
+        "Danijel",
+        "Erik",
+        "Jan",
+        "Marko"
+      ]
+    },
+    {
+      "id": "prezime",
+      "label": "Prezime",
+      "items": [
+        "Malnar",
+        "Ružić",
+        "Horvat",
+        "Barić",
+        "Vresk"
+      ]
+    },
+    {
+      "id": "grad",
+      "label": "Grad",
+      "items": [
+        "Split",
+        "Osijek",
+        "Zagreb",
+        "Crikvenica",
+        "Rijeka"
+      ]
+    }
+  ],
+  "clues": [
+    "Marko, zatim učenik iz Crikvenice i učenik koji se preziva Horvat družili su se ovog leta na letnjem kampu.",
+    "Ružić, koji nije Toni i učenik iz Rijeke, bave se i fudbalom.",
+    "Jan i Barić bili su među prvih pet i prošle godine.",
+    "Horvat nije iz Osijeka, a drugi hobi mu je šah.",
+    "Erik je osvojio maksimalan broj bodova u svom gradu Zagrebu.",
+    "Petoro učenika su Toni, Danijel, Malnar i učenici iz Crikvenice i iz Rijeke.",
+    "Ružić, koji se ne zove Jan, pobeđuje već tri godine zaredom."
+  ],
+  "solution": [
+    {
+      "ime": "Toni",
+      "prezime": "Horvat",
+      "grad": "Split"
+    },
+    {
+      "ime": "Danijel",
+      "prezime": "Ružić",
+      "grad": "Osijek"
+    },
+    {
+      "ime": "Erik",
+      "prezime": "Malnar",
+      "grad": "Zagreb"
+    },
+    {
+      "ime": "Jan",
+      "prezime": "Vresk",
+      "grad": "Crikvenica"
+    },
+    {
+      "ime": "Marko",
+      "prezime": "Barić",
+      "grad": "Rijeka"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "sah",
+  "title": "Šah",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "ime",
+      "label": "Ime",
+      "items": [
+        "Dino",
+        "Toni",
+        "Tihi",
+        "Robi"
+      ]
+    },
+    {
+      "id": "mjesto",
+      "label": "Osvojeno mjesto",
+      "items": [
+        "1. mjesto",
+        "2. mjesto",
+        "3. mjesto",
+        "4. mjesto"
+      ]
+    },
+    {
+      "id": "nagrada",
+      "label": "Nagrada",
+      "items": [
+        "mobitel",
+        "MP4 player",
+        "komplet šaha",
+        "knjiga"
+      ]
+    }
+  ],
+  "clues": [
+    "Dino je osvojio drugu nagradu, koja nije bila knjiga niti MP4 player.",
+    "Toni nije osvojio prvu nagradu, i u poretku nije bio iza Robija.",
+    "Robi nije osvojio komplet šaha.",
+    "Mobitel nije bio niti prva niti posljednja nagrada.",
+    "MP4 player osvojio je netko tko je bio iza Dina.",
+    "Četvrta nagrada radi i bez struje."
+  ],
+  "solution": [
+    {
+      "ime": "Tihi",
+      "mjesto": "1. mjesto",
+      "nagrada": "komplet šaha"
+    },
+    {
+      "ime": "Dino",
+      "mjesto": "2. mjesto",
+      "nagrada": "mobitel"
+    },
+    {
+      "ime": "Toni",
+      "mjesto": "3. mjesto",
+      "nagrada": "MP4 player"
+    },
+    {
+      "ime": "Robi",
+      "mjesto": "4. mjesto",
+      "nagrada": "knjiga"
+    }
+  ]
+}

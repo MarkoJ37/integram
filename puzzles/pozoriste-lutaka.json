@@ -1,0 +1,90 @@
+{
+  "id": "pozoriste-lutaka",
+  "title": "Pozorište lutaka",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "dan",
+      "label": "Dan",
+      "items": [
+        "sreda",
+        "četvrtak",
+        "petak",
+        "subota",
+        "nedelja"
+      ]
+    },
+    {
+      "id": "stariji",
+      "label": "Stariji brat/sestra",
+      "items": [
+        "Ana",
+        "Boris",
+        "Dina",
+        "Miomir",
+        "Stanko"
+      ]
+    },
+    {
+      "id": "mladji",
+      "label": "Mlađi brat/sestra",
+      "items": [
+        "Andrija",
+        "Milica",
+        "Petra",
+        "Renata",
+        "Časlav"
+      ]
+    },
+    {
+      "id": "predstava",
+      "label": "Predstava",
+      "items": [
+        "Biberče",
+        "Mali princ",
+        "Pepeljuga",
+        "Ružno pače",
+        "Tri praseta"
+      ]
+    }
+  ],
+  "clues": [
+    "Nijedna devojčica iz našeg integrama nije gledala predstavu 'Tri praseta'.",
+    "Dvoje dece čija imena počinju istim slovom gledalo je predstavu 'Pepeljuga'.",
+    "'Biberče' je bilo na repertoaru dan nakon što je Dina vodila svog mlađeg brata ili sestru u pozorište, a dan pre nego što su na predstavu vodili mlađu Renatu.",
+    "Boris je u pozorište lutaka vodio mlađu Andriju.",
+    "Stanko nije gledao 'Malog princa', koji je igran u petak, a mlađu Petru je starija sestra vodila u subotu."
+  ],
+  "solution": [
+    {
+      "dan": "sreda",
+      "stariji": "Boris",
+      "mladji": "Andrija",
+      "predstava": "Tri praseta"
+    },
+    {
+      "dan": "četvrtak",
+      "stariji": "Miomir",
+      "mladji": "Milica",
+      "predstava": "Pepeljuga"
+    },
+    {
+      "dan": "petak",
+      "stariji": "Dina",
+      "mladji": "Časlav",
+      "predstava": "Mali princ"
+    },
+    {
+      "dan": "subota",
+      "stariji": "Ana",
+      "mladji": "Petra",
+      "predstava": "Biberče"
+    },
+    {
+      "dan": "nedelja",
+      "stariji": "Stanko",
+      "mladji": "Renata",
+      "predstava": "Ružno pače"
+    }
+  ]
+}

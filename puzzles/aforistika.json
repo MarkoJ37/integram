@@ -1,0 +1,95 @@
+{
+  "id": "aforistika",
+  "title": "Aforistika",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "aforisticar",
+      "label": "Aforističar",
+      "items": [
+        "Milorad Bibin",
+        "Jandre Drmić",
+        "Abdurahman Halilović",
+        "Đorđe Otašević",
+        "Dragan J. Ristić"
+      ]
+    },
+    {
+      "id": "knjiga",
+      "label": "Knjiga",
+      "items": [
+        "Ispod crte",
+        "Lako je Sizifu",
+        "Optimisti iz Sodome",
+        "Prazina u slavoluku",
+        "Umor na mozgu"
+      ]
+    },
+    {
+      "id": "godina",
+      "label": "Godina",
+      "items": [
+        "2010",
+        "2012",
+        "2014",
+        "2016",
+        "2018"
+      ]
+    },
+    {
+      "id": "aforizam",
+      "label": "Aforizam",
+      "items": [
+        "Izdati i prodati",
+        "Lula mira? Hvala, ne pušimo",
+        "Pisci u tučama loše",
+        "Slušati njihove gluposti",
+        "Smislio sam dobar aforizam"
+      ]
+    }
+  ],
+  "clues": [
+    "Dragan J. Ristić je smislio prvi aforizam „Izdati i prodati”.",
+    "Knjigu „Lako je Sizifu” nije napisao Ristić.",
+    "Ni Ristić ni Bibin nisu objavili svoju knjigu 2016. godine.",
+    "Abdurahman Halilović je i knjigu i aforizam stvorio 2014. godine, a njegova knjiga je „Prazina u slavoluku”.",
+    "Aforizam „Slušati njihove gluposti” nastao je iste godine kad i knjiga „Prazina u slavoluku”.",
+    "Jandre Drmić je napisao knjigu „Optimisti iz Sodome”, ali je nije objavio 2012. godine.",
+    "Treći aforizam, „Pisci u tučama loše”, nastao je 2016. godine.",
+    "Knjigu „Ispod crte” objavio je autor trećeg aforizma.",
+    "Aforizam „Smislio sam dobar aforizam” nije nastao ni 2012. ni 2016. godine.",
+    "Milorad Bibin je smislio drugi aforizam, „Lula mira? Hvala, ne pušimo”, 2010. godine."
+  ],
+  "solution": [
+    {
+      "aforisticar": "Dragan J. Ristić",
+      "knjiga": "Umor na mozgu",
+      "godina": "2012",
+      "aforizam": "Izdati i prodati"
+    },
+    {
+      "aforisticar": "Milorad Bibin",
+      "knjiga": "Lako je Sizifu",
+      "godina": "2010",
+      "aforizam": "Lula mira? Hvala, ne pušimo"
+    },
+    {
+      "aforisticar": "Đorđe Otašević",
+      "knjiga": "Ispod crte",
+      "godina": "2016",
+      "aforizam": "Pisci u tučama loše"
+    },
+    {
+      "aforisticar": "Abdurahman Halilović",
+      "knjiga": "Prazina u slavoluku",
+      "godina": "2014",
+      "aforizam": "Slušati njihove gluposti"
+    },
+    {
+      "aforisticar": "Jandre Drmić",
+      "knjiga": "Optimisti iz Sodome",
+      "godina": "2018",
+      "aforizam": "Smislio sam dobar aforizam"
+    }
+  ]
+}

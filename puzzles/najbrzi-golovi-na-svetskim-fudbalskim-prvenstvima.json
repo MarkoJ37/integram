@@ -1,0 +1,110 @@
+{
+  "id": "najbrzi-golovi-na-svetskim-fudbalskim-prvenstvima",
+  "title": "Najbrži golovi na svetskim fudbalskim prvenstvima",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "tim",
+      "label": "Tim",
+      "items": [
+        "Turska",
+        "Severna Koreja",
+        "Engleska",
+        "Čehoslovačka",
+        "Nemačka"
+      ]
+    },
+    {
+      "id": "igrac",
+      "label": "Igrač",
+      "items": [
+        "Pak Seung-Zin",
+        "Hakan Šukur",
+        "Brajan Robson",
+        "Vaclav Mašek",
+        "Ernst Lener"
+      ]
+    },
+    {
+      "id": "protivnik",
+      "label": "Protivnik",
+      "items": [
+        "Južna Koreja",
+        "Portugal",
+        "Francuska",
+        "Austrija",
+        "Meksiko"
+      ]
+    },
+    {
+      "id": "vreme",
+      "label": "Vreme",
+      "items": [
+        "11. sekunda",
+        "15. sekunda",
+        "23. sekunda",
+        "24. sekunda",
+        "27. sekunda"
+      ]
+    },
+    {
+      "id": "prvenstvo",
+      "label": "Prvenstvo",
+      "items": [
+        "Italija - 1934.",
+        "Čile - 1962.",
+        "Engleska - 1966.",
+        "Španija - 1982.",
+        "Japan/Južna Koreja - 2002."
+      ]
+    }
+  ],
+  "clues": [
+    "Hakan je iz Turske i nije nastupio na prvenstvu u Italiji.",
+    "Strelac je na utakmici Nemačka - Austrija dao gol u 24. sekundi.",
+    "Godine 2002. Južna Koreja je kao domaćin primila najbrži gol u istoriji prvenstava, a strelac nije bio Englez.",
+    "Robson je dao gol Francuzima u 27. sekundi.",
+    "Lener je dao gol kasnije nego što ga je primio Meksiko.",
+    "U 23. sekundi Korejanac Pak je dao gol na prvenstvu održanom u Evropi, ali to nije bilo 1934. godine.",
+    "Francuska je primila brz gol u Španiji.",
+    "Portugal nije igrao utakmicu 1962. godine na kojoj je gol postignut u 15. sekundi.",
+    "Čehoslovačka nije postigla najbrži gol, ali ga je ipak dala ranije nego što ga je Francuska primila."
+  ],
+  "solution": [
+    {
+      "tim": "Turska",
+      "igrac": "Hakan Šukur",
+      "protivnik": "Južna Koreja",
+      "vreme": "11. sekunda",
+      "prvenstvo": "Japan/Južna Koreja - 2002."
+    },
+    {
+      "tim": "Severna Koreja",
+      "igrac": "Pak Seung-Zin",
+      "protivnik": "Portugal",
+      "vreme": "23. sekunda",
+      "prvenstvo": "Engleska - 1966."
+    },
+    {
+      "tim": "Engleska",
+      "igrac": "Brajan Robson",
+      "protivnik": "Francuska",
+      "vreme": "27. sekunda",
+      "prvenstvo": "Španija - 1982."
+    },
+    {
+      "tim": "Čehoslovačka",
+      "igrac": "Vaclav Mašek",
+      "protivnik": "Meksiko",
+      "vreme": "15. sekunda",
+      "prvenstvo": "Čile - 1962."
+    },
+    {
+      "tim": "Nemačka",
+      "igrac": "Ernst Lener",
+      "protivnik": "Austrija",
+      "vreme": "24. sekunda",
+      "prvenstvo": "Italija - 1934."
+    }
+  ]
+}

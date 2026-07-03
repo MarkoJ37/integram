@@ -1,0 +1,90 @@
+{
+  "id": "proizvodnja-i-jestivost-voca",
+  "title": "Proizvodnja i jestivost voća",
+  "difficulty": "hard",
+  "categories": [
+    {
+      "id": "voce",
+      "label": "Voće",
+      "items": [
+        "Banana",
+        "Breskva",
+        "Jabuka",
+        "Limun",
+        "Pomorandža"
+      ]
+    },
+    {
+      "id": "proizvodnja",
+      "label": "Proizvodnja",
+      "items": [
+        "6 miliona tona",
+        "8 miliona tona",
+        "40 miliona tona",
+        "43 miliona tona",
+        "45 miliona tona"
+      ]
+    },
+    {
+      "id": "tezina",
+      "label": "Prosečna težina",
+      "items": [
+        "75 grama",
+        "95 grama",
+        "105 grama",
+        "125 grama",
+        "175 grama"
+      ]
+    },
+    {
+      "id": "jestivost",
+      "label": "% jestivosti",
+      "items": [
+        "64%",
+        "65%",
+        "73%",
+        "84%",
+        "86%"
+      ]
+    }
+  ],
+  "clues": [
+    "Jestivost pomorandže u procentima je manja od jestivosti voća čija je proizvodnja u 2009-oj godini dostigla 43 miliona tona, ali je veća od jestivosti voća čija prosečna težina ploda iznosi 95 grama.",
+    "Prosečna težina banane je veća od prosečne težine voćke čija je prošlogodišnja proizvodnja iznosila 8 miliona tona, ali je manja od prosečne težine voćke čiji procenat jestivosti iznosi 64%.",
+    "Prošle godine je proizvedeno više breskvi nego voća čija prosečna težina ploda iznosi 105 grama, ali manje nego voća čiji procenat jestivosti iznosi 73%.",
+    "U 2009-oj godini je proizvedeno 45 miliona tona voća čiji procenat jestivosti po plodu iznosi 65%.",
+    "Prosečna težina jednog ploda jabuke, koje prošle godine nije proizvedeno 6 miliona tona, ne dostiže 175 grama, a njen procenat jestivosti ne iznosi 86%."
+  ],
+  "solution": [
+    {
+      "voce": "Banana",
+      "proizvodnja": "45 miliona tona",
+      "tezina": "95 grama",
+      "jestivost": "65%"
+    },
+    {
+      "voce": "Breskva",
+      "proizvodnja": "8 miliona tona",
+      "tezina": "75 grama",
+      "jestivost": "86%"
+    },
+    {
+      "voce": "Jabuka",
+      "proizvodnja": "43 miliona tona",
+      "tezina": "125 grama",
+      "jestivost": "84%"
+    },
+    {
+      "voce": "Limun",
+      "proizvodnja": "6 miliona tona",
+      "tezina": "105 grama",
+      "jestivost": "64%"
+    },
+    {
+      "voce": "Pomorandža",
+      "proizvodnja": "40 miliona tona",
+      "tezina": "175 grama",
+      "jestivost": "73%"
+    }
+  ]
+}

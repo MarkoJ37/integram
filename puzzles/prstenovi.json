@@ -1,0 +1,67 @@
+{
+  "id": "prstenovi",
+  "title": "Prstenovi",
+  "difficulty": "medium",
+  "categories": [
+    {
+      "id": "planet",
+      "label": "Planet",
+      "items": [
+        "Saturn",
+        "Uran",
+        "Jupiter",
+        "Neptun"
+      ]
+    },
+    {
+      "id": "prstenovi",
+      "label": "Broj prstenova",
+      "items": [
+        "4",
+        "5",
+        "8",
+        "13"
+      ]
+    },
+    {
+      "id": "velicina",
+      "label": "Veličina",
+      "items": [
+        "najveći",
+        "drugi po veličini",
+        "treći po veličini",
+        "četvrti po veličini"
+      ]
+    }
+  ],
+  "clues": [
+    "Uran nije najveći planet i nema najmanje prstenova.",
+    "Najveći planet nema najviše prstenova.",
+    "Planet koji je drugi po veličini ima duplo više prstenova od najvećeg planeta.",
+    "Saturn nije najveći planet od ova četiri planeta i ima manje prstenova od trećeg po veličini.",
+    "Najmanji planet ima manje prstenova od Saturna, a više od Jupitera.",
+    "Neptun ima manje prstenova od Urana."
+  ],
+  "solution": [
+    {
+      "planet": "Saturn",
+      "prstenovi": "8",
+      "velicina": "drugi po veličini"
+    },
+    {
+      "planet": "Uran",
+      "prstenovi": "13",
+      "velicina": "treći po veličini"
+    },
+    {
+      "planet": "Jupiter",
+      "prstenovi": "4",
+      "velicina": "najveći"
+    },
+    {
+      "planet": "Neptun",
+      "prstenovi": "5",
+      "velicina": "četvrti po veličini"
+    }
+  ]
+}

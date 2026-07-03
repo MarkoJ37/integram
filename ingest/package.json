@@ -1,0 +1,13 @@
+{
+  "name": "integram-ingest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI: slika zagonetke -> puzzles/<id>.json + azuriran index.json",
+  "bin": {
+    "integram-ingest": "./ingest.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest"
+  }
+}

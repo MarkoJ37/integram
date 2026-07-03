@@ -1,0 +1,90 @@
+{
+  "id": "pecarosi",
+  "title": "Pecaroši i njihove supruge",
+  "difficulty": "hard",
+  "categories": [
+    {
+      "id": "pecaros",
+      "label": "Pecaroš",
+      "items": [
+        "Dejan",
+        "Dragan",
+        "Zdravko",
+        "Ilija",
+        "Nikola"
+      ]
+    },
+    {
+      "id": "supruga",
+      "label": "Supruga",
+      "items": [
+        "Nevena",
+        "Jovana",
+        "Dragana",
+        "Svetlana",
+        "Vladana"
+      ]
+    },
+    {
+      "id": "zeleli",
+      "label": "Želeli",
+      "items": [
+        "čuvarka",
+        "mašinica",
+        "čerenac",
+        "meredov",
+        "štap"
+      ]
+    },
+    {
+      "id": "dobili",
+      "label": "Dobili",
+      "items": [
+        "udice",
+        "olovo",
+        "najlon",
+        "varalica",
+        "plovci"
+      ]
+    }
+  ],
+  "clues": [
+    "Jovana je kupila najlon, a Nevena odustala od planirane mašinice.",
+    "Komplet udica nije dobio Dejan, nego Svetlanin pecaroš.",
+    "Nikola je na kraju ostao bez željenog meredova.",
+    "Dama koja je planirala kupovinu štapa, na kraju nije uzela najlon, nego nešto drugo.",
+    "Draganin dragi, koji nema ni najduže ni najkraće ime, želeo je čuvarku, a nije dobio plovke. Pomenuta dvojica sa najkraćim imenima dobili su udice i \"jednu mnogo lepu varalicu\"."
+  ],
+  "solution": [
+    {
+      "pecaros": "Dejan",
+      "supruga": "Nevena",
+      "zeleli": "mašinica",
+      "dobili": "varalica"
+    },
+    {
+      "pecaros": "Dragan",
+      "supruga": "Dragana",
+      "zeleli": "čuvarka",
+      "dobili": "olovo"
+    },
+    {
+      "pecaros": "Zdravko",
+      "supruga": "Jovana",
+      "zeleli": "čerenac",
+      "dobili": "najlon"
+    },
+    {
+      "pecaros": "Ilija",
+      "supruga": "Svetlana",
+      "zeleli": "štap",
+      "dobili": "udice"
+    },
+    {
+      "pecaros": "Nikola",
+      "supruga": "Vladana",
+      "zeleli": "meredov",
+      "dobili": "plovci"
+    }
+  ]
+}

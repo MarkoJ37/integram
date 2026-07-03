@@ -1,0 +1,74 @@
+[
+  {
+    "id": "trka-gradova",
+    "title": "Trka po gradovima",
+    "categories_count": 4,
+    "difficulty": "easy"
+  },
+  {
+    "id": "aforistika",
+    "title": "Aforistika",
+    "categories_count": 4,
+    "difficulty": "medium"
+  },
+  {
+    "id": "najbrzi-golovi-na-svetskim-fudbalskim-prvenstvima",
+    "title": "Najbrži golovi na svetskim fudbalskim prvenstvima",
+    "categories_count": 5,
+    "difficulty": "medium"
+  },
+  {
+    "id": "pozoriste-lutaka",
+    "title": "Pozorište lutaka",
+    "categories_count": 4,
+    "difficulty": "medium"
+  },
+  {
+    "id": "prstenovi",
+    "title": "Prstenovi",
+    "categories_count": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": "sah",
+    "title": "Šah",
+    "categories_count": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": "takmicenje-iz-matematike",
+    "title": "Takmičenje iz matematike",
+    "categories_count": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": "valentinovo",
+    "title": "Valentinovo",
+    "categories_count": 3,
+    "difficulty": "medium"
+  },
+  {
+    "id": "na-pecanju",
+    "title": "Na pecanju",
+    "categories_count": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": "opservatorije-i-teleskopi",
+    "title": "Opservatorije i teleskopi",
+    "categories_count": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": "pecarosi",
+    "title": "Pecaroši i njihove supruge",
+    "categories_count": 4,
+    "difficulty": "hard"
+  },
+  {
+    "id": "proizvodnja-i-jestivost-voca",
+    "title": "Proizvodnja i jestivost voća",
+    "categories_count": 4,
+    "difficulty": "hard"
+  }
+]

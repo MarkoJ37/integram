@@ -1,0 +1,90 @@
+{
+  "id": "na-pecanju",
+  "title": "Na pecanju",
+  "difficulty": "hard",
+  "categories": [
+    {
+      "id": "ime",
+      "label": "Ime",
+      "items": [
+        "Veroljub",
+        "Darko",
+        "Dušan",
+        "Marko",
+        "Ognjen"
+      ]
+    },
+    {
+      "id": "prezime",
+      "label": "Prezime",
+      "items": [
+        "Bogdanović",
+        "Zorić",
+        "Kovačević",
+        "Mašić",
+        "Mišić"
+      ]
+    },
+    {
+      "id": "ulov",
+      "label": "Ulov",
+      "items": [
+        "jedna riba",
+        "dve ribe",
+        "tri ribe",
+        "pet riba",
+        "osam riba"
+      ]
+    },
+    {
+      "id": "pozicija",
+      "label": "Raspored na obali",
+      "items": [
+        "prvi",
+        "drugi",
+        "treći",
+        "četvrti",
+        "peti"
+      ]
+    }
+  ],
+  "clues": [
+    "Mašić je stajao na nekom parnom mestu po rasporedu na obali, njegovo ime se ne završava na slovo N, a njegov ulov nije manji od Zorićevog niti veći od Mišićevog.",
+    "Dvojica sa imenima na slovo D stajali su jedan pored drugog, jedan je ulovio tri ribice a drugi se prezivao Mišić, i na prvom sledećem mestu stajao je Ognjen koji je upecao tri ribe više ili manje nego Mišić.",
+    "Veroljub je upecao paran broj ribica i bio na parnom mestu, za Bogdanovića i Marka važi obrnuto - neparno mesto i neparan broj ulovljenih riba, a kod preostale dvojice nema takvih podudarnosti.",
+    "Kovačević je stajao prvi ili poslednji na obali, a isto mu važi i za ulov - najveći ili najmanji, dok se ni njegovo ime ni Zorićevo ne završavaju na slovo N.",
+    "Onaj koji je upecao dve ribe stajao je među poslednjom trojicom na obali."
+  ],
+  "solution": [
+    {
+      "ime": "Dušan",
+      "prezime": "Mišić",
+      "ulov": "osam riba",
+      "pozicija": "prvi"
+    },
+    {
+      "ime": "Darko",
+      "prezime": "Mašić",
+      "ulov": "tri ribe",
+      "pozicija": "drugi"
+    },
+    {
+      "ime": "Ognjen",
+      "prezime": "Bogdanović",
+      "ulov": "pet riba",
+      "pozicija": "treći"
+    },
+    {
+      "ime": "Veroljub",
+      "prezime": "Zorić",
+      "ulov": "dve ribe",
+      "pozicija": "četvrti"
+    },
+    {
+      "ime": "Marko",
+      "prezime": "Kovačević",
+      "ulov": "jedna riba",
+      "pozicija": "peti"
+    }
+  ]
+}

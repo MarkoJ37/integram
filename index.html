@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Integram</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div id="drawer-overlay" class="drawer-overlay"></div>
+
+<nav id="drawer" class="drawer" aria-label="Izbor zagonetke">
+  <div class="drawer-header">
+    <h2>Zagonetke</h2>
+    <button id="drawer-close" class="icon-btn" type="button" aria-label="Zatvori meni">✕</button>
+  </div>
+  <div id="menu-list" class="menu-list-container"></div>
+</nav>
+
+<header class="app-header">
+  <button id="burger-btn" class="icon-btn" type="button" aria-label="Otvori meni">☰</button>
+  <h1 class="app-title">Integram</h1>
+  <button id="help-btn" class="icon-btn" type="button" aria-label="Uputstvo">?</button>
+</header>
+
+<main id="main">
+  <div id="empty-state" class="empty-state">
+    <p>Izaberi zagonetku iz menija.</p>
+  </div>
+
+  <section id="play-screen" class="play-screen" hidden>
+    <div class="puzzle-meta">
+      <h2 id="puzzle-title"></h2>
+      <span id="puzzle-difficulty" class="difficulty-badge"></span>
+    </div>
+
+    <div id="grid-container" class="grid-container"></div>
+
+    <div class="controls">
+      <button id="check-btn" type="button" class="btn">Proveri</button>
+      <button id="hint-btn" type="button" class="btn">
+        Hint <span id="hint-count" class="hint-count">0</span>
+      </button>
+    </div>
+
+    <ol id="clues-list" class="clues-list"></ol>
+  </section>
+</main>
+
+<div id="onboarding-modal" class="modal-overlay">
+  <div class="modal">
+    <h2>Kako se igra</h2>
+    <ul class="onboarding-list">
+      <li>Prvi klik na polje &mdash; <strong>X</strong> (nije).</li>
+      <li>Drugi klik &mdash; <strong>O</strong> (jeste).</li>
+      <li>Treći klik &mdash; briše polje.</li>
+      <li><strong>Hint</strong> otkriva ili ispravlja jedno polje.</li>
+      <li><strong>Proveri</strong> označava netačno popunjena polja.</li>
+    </ul>
+    <div class="modal-actions">
+      <button id="onboarding-dismiss" type="button" class="btn">Razumem</button>
+      <button id="onboarding-never-show" type="button" class="btn btn-secondary">Ne prikazuj više</button>
+    </div>
+  </div>
+</div>
+
+<div id="win-overlay" class="modal-overlay">
+  <div class="modal">
+    <h2>Rešeno!</h2>
+    <p>Čestitamo, zagonetka je uspešno rešena.</p>
+    <div class="modal-actions">
+      <button id="win-close" type="button" class="btn">Nastavi</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

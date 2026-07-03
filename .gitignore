@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+.claude/
+
+# Izvorne slike zagonetki (test materijal za ingest, nisu deo runtime appa)
+/*.png
+/*.jpg
+/*.jpeg

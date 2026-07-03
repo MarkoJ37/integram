@@ -1,0 +1,90 @@
+{
+  "id": "opservatorije-i-teleskopi",
+  "title": "Opservatorije i teleskopi",
+  "difficulty": "hard",
+  "categories": [
+    {
+      "id": "observatorija",
+      "label": "Observatorija",
+      "items": [
+        "Zelenčuk (Kavkaz)",
+        "Kit Pik (Arizona)",
+        "Mauna Kea (Havaji)",
+        "Maunt Palomar (Kalifornija)",
+        "Siding Spring (Australija)"
+      ]
+    },
+    {
+      "id": "visina",
+      "label": "Nadmorska visina",
+      "items": [
+        "1164 m",
+        "1706 m",
+        "2064 m",
+        "2070 m",
+        "4194 m"
+      ]
+    },
+    {
+      "id": "precnik",
+      "label": "Prečnik ogledala",
+      "items": [
+        "3,80 m",
+        "3,81 m",
+        "3,89 m",
+        "5,08 m",
+        "6,10 m"
+      ]
+    },
+    {
+      "id": "godina",
+      "label": "Godina izgradnje",
+      "items": [
+        "1948.",
+        "1973.",
+        "1975.",
+        "1976.",
+        "1979."
+      ]
+    }
+  ],
+  "clues": [
+    "Observatorija Zelenčuk (koja nije najstarija) sagrađena je na nadmorskoj visini od 2070 metara.",
+    "Observatorija Kit Pik ima teleskop sa ogledalom najvećeg prečnika i sagrađena je pre observatorije koja se nalazi na najvećoj nadmorskoj visini, ali i pre australijske observatorije.",
+    "Observatorija Maunt Palomar nalazi se na većoj nadmorskoj visini od observatorije sagrađene 1975. godine, ali na manjoj nadmorskoj visini od observatorije opremljene teleskopom sa ogledalom prečnika 3,81 metar.",
+    "Observatorija sagrađena na obroncima vulkana Mauna Kea na Havajima ima teleskop sa ogledalom najmanjeg prečnika, ali taj teleskop nije pušten u rad 1976. godine.",
+    "Observatorija na Kit Piku (koja se ne nalazi na najvećoj nadmorskoj visini) sagrađena je posle observatorije koja ima ogledalo prečnika 5,08 metara, ali ipak pre observatorije izgrađene na nadmorskoj visini od 1164 metara."
+  ],
+  "solution": [
+    {
+      "observatorija": "Zelenčuk (Kavkaz)",
+      "visina": "2070 m",
+      "precnik": "3,81 m",
+      "godina": "1976."
+    },
+    {
+      "observatorija": "Kit Pik (Arizona)",
+      "visina": "2064 m",
+      "precnik": "6,10 m",
+      "godina": "1973."
+    },
+    {
+      "observatorija": "Mauna Kea (Havaji)",
+      "visina": "4194 m",
+      "precnik": "3,80 m",
+      "godina": "1979."
+    },
+    {
+      "observatorija": "Maunt Palomar (Kalifornija)",
+      "visina": "1706 m",
+      "precnik": "5,08 m",
+      "godina": "1948."
+    },
+    {
+      "observatorija": "Siding Spring (Australija)",
+      "visina": "1164 m",
+      "precnik": "3,89 m",
+      "godina": "1975."
+    }
+  ]
+}
